@@ -1,0 +1,23 @@
+# 运行时产物
+*.log
+*_out.txt
+proxy.log
+time_server.log
+fat_read_out.txt
+assign_out.txt
+eject_card.txt
+
+# 本地照片（自行放置，按 tools/annotate_figure.py 里的相对名）
+board-photo.jpg
+
+# 系统垃圾
+Thumbs.db
+.DS_Store
+__pycache__/
+
+# 脚本运行产物（含磁盘序列号/探测结果，勿提交）
+card_probe.txt
+flash_result.txt
+
+# 本机 MAC 忽略列表（可能含真实 MAC，勿提交）
+dhcp_local_macs.txt
